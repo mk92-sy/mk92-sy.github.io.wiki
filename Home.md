@@ -5,4 +5,4 @@
 ## 연결되어 있는 프로젝트  
   
 ### dotori-ui  
-스토리북 링크 [https://mk92-sy.github.io/dotori-ui]
+[스토리북 링크](https://mk92-sy.github.io/dotori-ui)
